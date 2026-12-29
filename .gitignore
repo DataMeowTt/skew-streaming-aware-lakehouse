@@ -1,0 +1,41 @@
+# Internal documents (local only)
+Bao_cao_Skew_Aware_Streaming_Lakehouse.docx
+PROJECT_SPEC.md
+CLAUDE.md
+~$*
+
+# Java / Maven
+target/
+dependency-reduced-pom.xml
+*.class
+hs_err_pid*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Spark local artifacts
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Benchmark raw output (keep the folder)
+bench/runs/*
+!bench/runs/.gitkeep
+
+# Logs, secrets, local overrides
+*.log
+.env
+docker-compose.override.yml
+
+# Tooling / IDE / OS
+.codegraph/
+.claude/settings.local.json
+.idea/
+*.iml
+.vscode/
+.DS_Store
